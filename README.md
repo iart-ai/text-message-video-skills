@@ -2,6 +2,8 @@
 
 > Text-message animation skills for AI coding agents — turn a chat script into a scroll-stopping iMessage/WhatsApp/SMS conversation video, rendered from a messages array.
 
+![Text Message Video Skills — animated showcase](./showcase.gif)
+
 ## Install
 
 ```bash
