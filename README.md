@@ -18,7 +18,7 @@ Or add it as a Claude Code plugin marketplace:
 
 then `/plugin install text-message-video-skills`.
 
-The skills run in Claude Code, Cursor, Codex, and 40+ agents. The full agent runs at **[iart.ai](https://iart.ai)**.
+The skills run in Claude Code, Cursor, Codex, and 40+ agents. The full agent runs at **[iart.ai](https://iart.ai/?utm_source=github&utm_medium=readme&utm_campaign=text-message-video-skills&utm_content=funnel)**.
 
 ## What's included
 
@@ -26,7 +26,7 @@ The skills run in Claude Code, Cursor, Codex, and 40+ agents. The full agent run
 |-------|--------------|
 | [text-message-animation](./skills/text-message-animation) | Animate a chat conversation — bubbles pop in one at a time, typing indicators pulse, sounds land on send, the thread auto-scrolls — across iMessage/WhatsApp/SMS, rendered from a script or CSV so one template prints endless videos. |
 
-*Want these as editable, on-brand videos at scale — swap the script, lock the look, batch hundreds from a CSV? [iart.ai](https://iart.ai) is the AI motion agent that does that from a prompt or data.*
+*Want these as editable, on-brand videos at scale — swap the script, lock the look, batch hundreds from a CSV? [iart.ai](https://iart.ai/?utm_source=github&utm_medium=readme&utm_campaign=text-message-video-skills&utm_content=link) is the AI motion agent that does that from a prompt or data.*
 
 ## When it activates
 
@@ -80,4 +80,4 @@ MIT
 
 ---
 
-Built by **[iart.ai](https://iart.ai)** — the AI motion agent: describe it in a prompt — or point it at a CSV or brand kit — and get editable, on-brand motion graphics with exact text and numbers, one-click edits, and batch export.
+Built by **[iart.ai](https://iart.ai/?utm_source=github&utm_medium=readme&utm_campaign=text-message-video-skills&utm_content=footer)** — the AI motion agent: describe it in a prompt — or point it at a CSV or brand kit — and get editable, on-brand motion graphics with exact text and numbers, one-click edits, and batch export.
