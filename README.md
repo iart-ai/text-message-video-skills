@@ -10,13 +10,21 @@
 npx skills add iart-ai/text-message-video-skills
 ```
 
+Or add it as a Claude Code plugin marketplace:
+
+```bash
+/plugin marketplace add iart-ai/text-message-video-skills
+```
+
+then `/plugin install text-message-video-skills`.
+
 Works with Claude Code, Cursor, Codex, GitHub Copilot, and 40+ agents.
 
 ## What's included
 
 | Skill | What it does |
 |-------|--------------|
-| [text-message-animation](./text-message-animation) | Animate a chat conversation — bubbles pop in one at a time, typing indicators pulse, sounds land on send, the thread auto-scrolls — across iMessage/WhatsApp/SMS, rendered from a script or CSV so one template prints endless videos. |
+| [text-message-animation](./skills/text-message-animation) | Animate a chat conversation — bubbles pop in one at a time, typing indicators pulse, sounds land on send, the thread auto-scrolls — across iMessage/WhatsApp/SMS, rendered from a script or CSV so one template prints endless videos. |
 
 *Want these as editable, on-brand videos at scale — swap the script, lock the look, batch hundreds from a CSV? [iart.ai](https://iart.ai) is the AI motion agent that does that from a prompt or data.*
 
@@ -35,7 +43,7 @@ Works with Claude Code, Cursor, Codex, GitHub Copilot, and 40+ agents.
 
 ## Skills
 
-- [text-message-animation](./text-message-animation)
+- [text-message-animation](./skills/text-message-animation)
 
 ## Topics
 
