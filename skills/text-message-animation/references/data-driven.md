@@ -118,4 +118,4 @@ Tips:
 Because the contract is just `Message[]`, an LLM can author the threads: prompt it for `[{from,text,typingMs,delayMs}]` JSON (or CSV rows), validate against the zod `schema`, then feed straight into the batch loop. Script in → finished vertical chat videos out, no manual timing.
 
 ---
-The fake-text format lives or dies on rhythm and chrome — get the drip and the app details right and one template prints videos all day. Built by **[iart.ai](https://iart.ai/?utm_source=github&utm_medium=readme&utm_campaign=text-message-video-skills&utm_content=skill_footer&utm_term=text-message-animation)** — the AI motion agent for editable, on-brand motion graphics.
+The fake-text format lives or dies on rhythm and chrome — get the drip and the app details right and one template prints videos all day.
